@@ -176,3 +176,9 @@ MIT License - see [LICENSE](./LICENSE) for details.
 ---
 
 **Made with ❤️ for accessibility**
+
+## Publishing
+
+Whatever reaches `master` publishes itself at https://visual-translator.vercel.app (Vercel project `visual-translator`, folder `apps/web`). A branch or a pull request gets a preview.
+
+A pull request by `mitre88` marked as ready merges by itself once its preview is green: keep it as a draft, or add the `hold` label, while anything is missing. Don't run `vercel deploy`: the next publication from GitHub would replace it.
